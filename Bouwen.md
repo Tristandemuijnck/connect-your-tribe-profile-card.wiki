@@ -1,1 +1,1 @@
-Bouwen page
+De bouwfase is begonnen met het opzetten van de juiste mappenstructuur. Daarnaast heb ik node geinstalleerd en heb ik de benodigde packages geinstalleerd. Vervolgens heb ik mijn oude visitekaartje omgezet naar de node omgeving. Ik heb de head partial aangepast met de juiste title en styling imports. Daarna heb ik velden vervangen waar mogelijk met API data. Dit was onder andere mijn naam, achternaam en squat.
