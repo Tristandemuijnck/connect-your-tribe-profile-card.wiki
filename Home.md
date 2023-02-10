@@ -8,7 +8,7 @@ Hieronder staan links naar de verschillende fases van de dev-lifecycle die ik do
 
 * [Bouwen](https://github.com/Tristandemuijnck/connect-your-tribe-profile-card/wiki/Bouwen)
 
-* [Integreren](https://github.com/Tristandemuijnck/connect-your-tribe-profile-card/Integreren)
+* [Integreren](https://github.com/Tristandemuijnck/connect-your-tribe-profile-card/wiki/Integreren)
 
 * [Testen](https://github.com/Tristandemuijnck/connect-your-tribe-profile-card/wiki/Testen)
 
